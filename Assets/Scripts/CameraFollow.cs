@@ -7,14 +7,22 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private Transform target;
     [SerializeField] private Vector3 offset = new Vector3(0f, 4f, -8f);
     [SerializeField] private float smoothSpeed = 6f;
+    [Tooltip("Kameranın baktığı nokta. Ana menüde X'i 3 yaparsan kule ekranın soluna kayar.")]
+    [SerializeField] private Vector3 lookOffset = new Vector3(0f, -2f, 0f);
 
     private float lowestY;
 
     private void Start()
     {
+        Snap();
+    }
+
+    // Kamerayı hemen topun üstüne getirir (oyun başı / demo yeniden başlarken)
+    public void Snap()
+    {
         lowestY = target.position.y;
         transform.position = target.position + offset;
-        transform.LookAt(target.position + Vector3.down * 2f);
+        transform.LookAt(target.position + lookOffset);
     }
 
     private void LateUpdate()

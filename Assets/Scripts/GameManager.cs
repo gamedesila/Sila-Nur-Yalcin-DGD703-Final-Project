@@ -2,8 +2,6 @@ using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using Unity.VisualScripting;
-
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -14,7 +12,7 @@ using UnityEngine.InputSystem;
 // Butonlar:
 //  HUD PauseButton -> PauseGame
 //  PausePanel: ResumeButton -> ResumeGame | SettingsButton -> OpenSettings | MainMenuButton -> GoToMainMenu
-//  GameOverPanel: RestartButton -> RestartGame | MainMenuButton -> GoToMainMenu
+//  GameOverPanel: RestartButton -> RestartGame | NextLevelButton -> NextLevel | MainMenuButton -> GoToMainMenu
 public class GameManager : MonoBehaviour
 {
     public const string BestScoreKey = "BestScore";
@@ -28,6 +26,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text scoreText;
     [SerializeField] private TMP_Text timeText;
     [SerializeField] private TMP_Text livesText;
+    [SerializeField] private TMP_Text levelText;        // opsiyonel: "LEVEL 3"
     [SerializeField] private Color warningColor = new Color(1f, 0.35f, 0.35f);
 
     [Header("Panels")]
@@ -39,6 +38,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text resultTitleText;
     [SerializeField] private TMP_Text finalScoreText;
     [SerializeField] private TMP_Text bestScoreText;
+    [SerializeField] private GameObject nextLevelButton;  // sadece kazanınca görünür
 
     [Header("Scenes")]
     [SerializeField] private string mainMenuSceneName = "MainMenu";
@@ -63,6 +63,7 @@ public class GameManager : MonoBehaviour
         lives = startLives;
         timeLeft = gameDuration;
         scoreText.text = "SCORE: 0";
+        if (levelText != null) levelText.text = "LEVEL " + LevelProgress.Current;
         livesText.text = "LIVES: " + lives;
         UpdateTimeText();
     }
@@ -167,7 +168,9 @@ public class GameManager : MonoBehaviour
     // Ball, yeşil zemine inince çağırır
     public void WinGame()
     {
-        EndGame(true, "YOU WIN!");
+        int finished = LevelProgress.Current;
+        LevelProgress.Advance(); // sonraki oyunda bir üst level açılır
+        EndGame(true, "LEVEL " + finished + " COMPLETE!");
     }
 
     private void EndGame(bool win, string title)
@@ -185,6 +188,7 @@ public class GameManager : MonoBehaviour
         }
 
         resultTitleText.text = title;
+        if (nextLevelButton != null) nextLevelButton.SetActive(win);
         finalScoreText.text = "SCORE: " + score;
         bestScoreText.text = "BEST: " + best;
         gameOverPanel.Show(); // JUICE: UIPanel ile scale + fade girişi
@@ -192,6 +196,12 @@ public class GameManager : MonoBehaviour
 #if UNITY_ANDROID || UNITY_IOS
         if (!win) Handheld.Vibrate();
 #endif
+    }
+
+    // Win ekranındaki NextLevelButton -> OnClick (level zaten arttı, sahneyi yeniden yüklemek yeterli)
+    public void NextLevel()
+    {
+        SceneLoader.Load(SceneManager.GetActiveScene().name);
     }
 
     public void RestartGame()

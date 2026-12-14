@@ -20,11 +20,25 @@ public class HelixTower : MonoBehaviour
     [SerializeField] private float outerRadius = 2.5f;
     [SerializeField] private float segmentThickness = 0.3f;
 
-    [Header("Colors")]
-    [SerializeField] private Color poleColor = new Color(0.92f, 0.92f, 0.96f);
-    [SerializeField] private Color safeColor = new Color(0.25f, 0.6f, 1f);
-    [SerializeField] private Color dangerColor = new Color(1f, 0.3f, 0.3f);
-    [SerializeField] private Color goalColor = new Color(0.3f, 0.9f, 0.45f);
+    [Header("Colors (her level sıradaki tema)")]
+    [SerializeField] private LevelTheme[] themes =
+    {
+        //            ad        arka plan   kule       güvenli    tehlike    hedef
+        new LevelTheme("Coral",  "#FDE7DC", "#B9412D", "#F26A4B", "#2A2340", "#FFD23F"),
+        new LevelTheme("Ocean",  "#0F2B3D", "#163E55", "#2EC4B6", "#FF8FAB", "#FFD23F"),
+        new LevelTheme("Mint",   "#E3F6EE", "#2C8A68", "#3CC394", "#1C1A27", "#FFB703"),
+        new LevelTheme("Sunset", "#2B1531", "#45213F", "#F7A23B", "#9BE3FF", "#FFFFFF"),
+        new LevelTheme("Berry",  "#FFE3F1", "#8E2A6B", "#E85DA8", "#23163A", "#FFD23F"),
+    };
+
+    [Header("Difficulty (her level'da artar)")]
+    [SerializeField] private int extraRingsPerLevel = 2;
+    [SerializeField] private int maxRings = 30;
+
+    private Color poleColor, safeColor, dangerColor, goalColor;
+
+    public int Level { get; private set; }
+    public LevelTheme Theme { get; private set; }
 
     [Header("Control")]
     [SerializeField] private float dragSensitivity = 0.4f;
@@ -38,15 +52,75 @@ public class HelixTower : MonoBehaviour
 
     private void Awake()
     {
+        ApplyLevel();
         BuildTower();
     }
 
+    private void ApplyLevel()
+    {
+        Level = LevelProgress.Current;
+
+        // Renkler: Level 1 = Coral, Level 2 = Ocean ... sonra başa döner
+        Theme = themes[(Level - 1) % themes.Length];
+        poleColor = Theme.pole;
+        safeColor = Theme.safe;
+        dangerColor = Theme.danger;
+        goalColor = Theme.goal;
+
+        Camera cam = Camera.main;
+        if (cam != null)
+        {
+            cam.clearFlags = CameraClearFlags.SolidColor;
+            cam.backgroundColor = Theme.background;
+        }
+
+        // Zorluk: her level'da daha çok halka ve tehlike
+        ringCount = Mathf.Min(maxRings, ringCount + (Level - 1) * extraRingsPerLevel);
+        maxDangerPerRing = Mathf.Min(4, maxDangerPerRing + (Level - 1) / 3);
+    }
+
+    [Header("Menu Demo (ana menüde arka planda kendi oynar)")]
+    [SerializeField] private float demoRotateSpeed = 60f;
+    [SerializeField] private float demoTurnEvery = 2.5f;
+
+    private float demoDirection = 1f;
+    private float demoTimer;
+
+    // Sahnede GameManager yoksa (ana menü) kule kendi kendine döner
+    public bool IsDemo => GameManager.Instance == null;
+
     private void Update()
     {
-        if (GameManager.Instance != null && !GameManager.Instance.IsPlaying) return;
+        if (IsDemo)
+        {
+            demoTimer += Time.deltaTime;
+            if (demoTimer > demoTurnEvery)
+            {
+                demoTimer = 0f;
+                demoDirection = Random.value < 0.5f ? -1f : 1f; // ara sıra yön değiştir, oynuyormuş gibi
+            }
+            transform.Rotate(0f, demoRotateSpeed * demoDirection * Time.deltaTime, 0f);
+            return;
+        }
+
+        if (!GameManager.Instance.IsPlaying) return;
 
         float delta = GetDragDeltaX() * dragSensitivity + GetKeyboardAxis() * keyboardSpeed * Time.deltaTime;
         if (delta != 0f) transform.Rotate(0f, -delta, 0f);
+    }
+
+    // Demo bitince kuleyi baştan kurar
+    public void Rebuild()
+    {
+        foreach (Transform child in transform)
+        {
+            child.DOKill();
+            Destroy(child.gameObject);
+        }
+        rings.Clear();
+        ringHeights.Clear();
+        transform.rotation = Quaternion.identity;
+        BuildTower();
     }
 
     // ---------- Kuleyi kur ----------

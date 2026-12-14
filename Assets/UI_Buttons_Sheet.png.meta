@@ -1,0 +1,3247 @@
+fileFormatVersion: 2
+guid: 4a8eb1093e268a14a8538af29c539a01
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1217
+        width: 195
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cac7138c97180946b8dc835a579fb44
+      internalID: -705749386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_1
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1217
+        width: 97
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27cada4755c559648b8877e11e5eba58
+      internalID: -1178616498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_2
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1217
+        width: 99
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb98ad89f2516d44827b678d3016c28
+      internalID: -833886313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_3
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1172
+        width: 195
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 894824254d5d53249890e5093dc2713d
+      internalID: -1087736030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Button_Yellow_Wide
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1172
+        width: 97
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 40, y: 20, z: 40, w: 20}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d42a7e6e083d2c14ba47ae66504c9cc5
+      internalID: 1192882403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_5
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1172
+        width: 99
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eadcde0095049d46ace688ec5182166
+      internalID: -879074084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_6
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1121
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5bb5d47cfb037f4c8089185cb2bf45e
+      internalID: 1025147935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_7
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1121
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b541ddff1a2407d4799df2a938c90dd1
+      internalID: -823172226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1121
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f6f7d925b3d72a4897871936dc9a0d8
+      internalID: -908423170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_9
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1062
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e70fcf9fcfd954c847cdac0c7f6dcd
+      internalID: 1768825424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_10
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1062
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda3e6d96c390874f9671338f2591c79
+      internalID: -732931012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_11
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1062
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89df9bb8448eb50469fb0e4648d392b3
+      internalID: -110569194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_12
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1062
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5829eba90f47e54ba021dfbd521e7c5
+      internalID: 602723487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_13
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1062
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b50d10a10b1117d43a4c5b0f663010f2
+      internalID: -2095099994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_14
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1062
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42d3f223c285b7940b5f4516708a7ce1
+      internalID: 1385832207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_15
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1014
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7055a52fc7cb71247940940f89c98921
+      internalID: 376312036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_16
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1014
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96fb502525423d24aabefe805e5d1cd3
+      internalID: 1161347928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_17
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1014
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9fbb608b1a2c5749b9104d0bbb68cc8
+      internalID: 763442002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_18
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1014
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eff9cf51b0b884b42b193662cc940e82
+      internalID: 1321542579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_19
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1014
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8ba20789d59c074788966af80798a19
+      internalID: 1657566093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_20
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 1014
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e1fa550b820ff4482491e86dbfe643
+      internalID: -1368932442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_21
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 966
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b33a27b3bb2684f82ff5fcd3720483
+      internalID: 1677693456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_22
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 966
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f29b874cbcd270146908659bf1558334
+      internalID: -2110927335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_23
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 966
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68fd2f93e18a5204dade34a8dc9af497
+      internalID: 407525972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_24
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 966
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd21c1454517f1748817f1cbfcd9f06f
+      internalID: -1892829996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_25
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 966
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cab9c229cbb75c146853ef9f632e0fe7
+      internalID: -1667022600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_26
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 966
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 399769e5e9a713e45b339c87ec8c9207
+      internalID: 2090118958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_27
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 917
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaeff640a26fe7046b7c8f8bf6a8653c
+      internalID: 178914729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_28
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 917
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 940b274680d6bb240991fa624b57c44d
+      internalID: -1831509695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_29
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 917
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5e26299c26e6ca4c950cd8d17b80f57
+      internalID: 776537731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_30
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 917
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79cbf4aec691f542af90c39d7a82e81
+      internalID: -1721146901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_31
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 917
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b62ae30c65f49a4f9f001f2aae45b2c
+      internalID: 284266197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_32
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 917
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d3f00f67ad5d3a47badc57c4daea679
+      internalID: 475338046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_33
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 867
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fccbcc01d171354aa3a00458d24a0c1
+      internalID: 224237933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_34
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 867
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31520b182cd95a49b3a36e2791e7e65
+      internalID: -573523911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_35
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 867
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c3da5db5715584ca3ab1966fc53d16
+      internalID: 1130036886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_36
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 867
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ad41185fb9c32f4e817365cc24f5c2d
+      internalID: 1713911730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_37
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 867
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adcb1fcdaad3e874ebe2fb06ba6efc9b
+      internalID: -2009071611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_38
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 867
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fe40bac6ee3d1348bd1640fbe4890c8
+      internalID: -1280802248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_39
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 817
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e46ca2348f7283f4bbb943e8f36d103e
+      internalID: 1363791638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_40
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 817
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbcdda7cd5cdc1e4ebb4cae58a72866b
+      internalID: 2057735023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_41
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 817
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad24b76054f41c84a87a1d380e0ce896
+      internalID: -1953662835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_42
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 817
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df26999f2c5a99049b388142ae7a78ea
+      internalID: 1580108612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_43
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 817
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1f9443ffe45cb84bab867980949c7ab
+      internalID: -2020470794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_44
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 817
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad3b84e2dbb200f479d7fe88229ecd4f
+      internalID: -1792141498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_45
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 769
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b92920a6087340d498afe9c62453c63c
+      internalID: -270174512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_46
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 769
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d4d94659314b6c42a6522958733fbb5
+      internalID: -202795597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_47
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 769
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89cdf5ccc7a6ffe40afcd48e834ac935
+      internalID: -819086980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_48
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 769
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03727ab0d6461564fb16c7da62febc5d
+      internalID: 1375153064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_49
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 769
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd8717c24f933b41b7d0b66bc1b6e42
+      internalID: 1794539320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_50
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 769
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3049998e2d629a4eab006330e9e988b
+      internalID: -1649132934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_51
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 721
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4f58df173d103a429fa0d381480c1b8
+      internalID: -244240123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_52
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 721
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f35b35317dd2be45ab155be50e982bb
+      internalID: 909358497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_53
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 721
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1b99195e535a4e49bcde243ec1abbcd
+      internalID: -1269715709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_54
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 721
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a99baec19762447b68ce58a84567e4
+      internalID: -1116059163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_55
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 721
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fccce4d3a9d38c4c8366b7b99fc8885
+      internalID: -375134158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_56
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 721
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb9b06875c0f054aa91ac3e76dbfe93
+      internalID: -289937566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_57
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 672
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e83e8bc89a24073489371bdcc9c96f8c
+      internalID: -1966129773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_58
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 672
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786419eaba787794da860521d5f0f44d
+      internalID: -576509916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_59
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 672
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316c20884a81b5f4598578a1d1d33b78
+      internalID: -940805081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_60
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 672
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a5e1cf6f943ecf47b769ebc637b9d8f
+      internalID: -534523558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_61
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 672
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bccd5f408aeb2d74e8af5335ea48ed6f
+      internalID: 1134878623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_62
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 672
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52e36e9779a4ddd41a571a126e1f6fea
+      internalID: -961615563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_63
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 622
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcbb8ef30d1707a4fa96e73192484481
+      internalID: 331957611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_64
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 622
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3abba9696e169634dba60e4afc2932c3
+      internalID: 1974898847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_65
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 622
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c8f680ff9d44d4e9ac16eaec214882
+      internalID: 764062343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_66
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 622
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab971b670d48d5b4e9c41eb730be0e85
+      internalID: 308631895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_67
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 622
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a677962e43fd84544b8965d688182e57
+      internalID: -471223702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_68
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 622
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ca13c0d17630644b03a983d6bad3d3
+      internalID: 16317609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_69
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 572
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26d8ecb84ef23d3418ba8c86fc51f97e
+      internalID: -198792940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_70
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 572
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479788e253ee2894784ec8f5f06dc732
+      internalID: -1768109347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_71
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 572
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d2b0781fe1f8a24cb2c082cd09654ba
+      internalID: 1991177408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_72
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 572
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec700065cb441e64e94a36bc7097e9a0
+      internalID: 1261964587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_73
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 572
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 535f6f0f0ac018f44b6c340f63192ef4
+      internalID: 658969315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_74
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 572
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc75c98de48d9784a8996fa07a99bdbc
+      internalID: -1398430137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_75
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 525
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34b4a669856c78845ab5f253c86238ee
+      internalID: 576923922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_76
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 525
+        width: 45
+        height: 46
+      alignment: 9
+      pivot: {x: -7.707484, y: 9.272109}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6fedbce58cce604081a121ea73fcc4d
+      internalID: 689196955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_77
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 525
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 832f283b4a2bcb44ea103b176e887ad9
+      internalID: 1179583900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_78
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 525
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa5b4190d9c7e2d4f8dd5c930d3b3d00
+      internalID: -2017528100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_79
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 525
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf285c1df20f4de4e9dc5b6183e9f359
+      internalID: -428480306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_80
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 525
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f1b6a4adf9f014caebedcc1dbf80cc
+      internalID: 1611278792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_81
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 476
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b3ad7f57227c04cb42c50a143af55c
+      internalID: -75478067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_82
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 476
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c6ab40bd3876694a84fd8faf31af8ca
+      internalID: 1649065100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_83
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 476
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6770189d0cd00e41875e47a05824ec3
+      internalID: -625183263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_84
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 476
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dc313210c849ab499766238619b6122
+      internalID: -1200986405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_85
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 476
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 706df7c802207984a9cea489fadd6a13
+      internalID: 151081806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_86
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 476
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f6514e88036b2428a5ce22b8381c9e
+      internalID: 2014447162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_87
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 427
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09475ea167130364994ecb7fd353c019
+      internalID: 90549686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_88
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 427
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498e08aadef4d1941a74f043c3380acb
+      internalID: -1807724072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_89
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 427
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 585aae18efbc9e84d8e05a0fe6a257f6
+      internalID: 1014078152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_90
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 427
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33509db12de11544db70c66dea1f2390
+      internalID: -1149023070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_91
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 427
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 340f1887a3c0b8a468c5799f871bbefb
+      internalID: -820639797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_92
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 427
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1fddc7bc26f7574f897dc9dacf12ba3
+      internalID: -1122102330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_93
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 378
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a135b08ed82c1514c94783c9f51973b0
+      internalID: -1725892132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_94
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 378
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0566b5e94db4ac74b9bf03d722a3dc87
+      internalID: 690412801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_95
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 378
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16dc11cf2afea64d9bf9e8315a9cbcd
+      internalID: 277503929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_96
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 378
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f01438de7fde1e4289e4416d02eb406
+      internalID: 1062127075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_97
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 378
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96299c313cb14bc4986b6356ea6178fd
+      internalID: 638828421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_98
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 378
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8e39793793d88d46b8580b3f2496c6d
+      internalID: 2138549605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_99
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 329
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f1f216c926b8e47bd59a82dbe46fbb
+      internalID: 1724206245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_100
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 329
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53009e5ed5e7dea42b15e3cd3ddb8d0a
+      internalID: 697824421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_101
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 329
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9775759c216568c42a5423574572c7ef
+      internalID: -856064127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_102
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 329
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec28c089af3cc749ae963d85e81d868
+      internalID: 1657970198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_103
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 329
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1181522414c71e4dbc99e00f7c0378f
+      internalID: 19391669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_104
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 329
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bae99076dd2bef498a2eb7f32bed6ec
+      internalID: 572046925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_105
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 281
+        width: 90
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5189dbb386b5d4f8b96d6727f5b892
+      internalID: 441870083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_106
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 281
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c76c411bbbb30e41b4e0f59a3bb37d8
+      internalID: 1934773351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_107
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 281
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1e6ebb856a673d4b8d863eb594d82b5
+      internalID: 1255185072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_108
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 281
+        width: 90
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64485fd2011c5c49a0cb5e87e4b5b6c
+      internalID: 1899804974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_109
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 281
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 633bfc622f2831b43b7027d52e8d4a6e
+      internalID: 811583169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_110
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 281
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab9a1ab0c1d803749ba4b1bf7c23fb3c
+      internalID: -744766940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_111
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 231
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4693e186c54a1e74cacb4392955ae98a
+      internalID: 202005613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_112
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 231
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1999249c4e674cb42800534e9689c795
+      internalID: -35901102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_113
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 231
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dac68aef1ec2734da08c8b70dd566b9
+      internalID: 1176521148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_114
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 231
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440b3d827126ac943a4f9d01d3d5bade
+      internalID: -1107661079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_115
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 231
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f4481d420f35640b43aa79b6fe27d0
+      internalID: -1176411466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_116
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 231
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc94a7e84a944f4aba210dfe3e69e33
+      internalID: 2103747181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_117
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 182
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 453e1a4fa33d6f347b2389a36afd9336
+      internalID: 862855355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_118
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 182
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3dbc14f03b40ad4fb6f8539ddc4fbdf
+      internalID: 1469165777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_119
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 182
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f744e6d09ca9d468162ec3e106a0fe
+      internalID: -253895835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_120
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 182
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6335bdcae049a44794bf60d6c785a18
+      internalID: -39729256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_121
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 182
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b16c763b81042da458fb606ef438e88a
+      internalID: 384413129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_122
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 182
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49a4ae5debdcad44c9f03691cfc49013
+      internalID: 457343594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_123
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 133
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7683dbfc35a90904993a94337f373888
+      internalID: -1874507926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_124
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 133
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 927e417dba9e6794282ff340f95780be
+      internalID: 741059275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_125
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 133
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2655ca9ab9f04d244ba130c524986c3d
+      internalID: 456529607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_126
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 133
+        width: 90
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b38622f67a486f6449bc842983e80f82
+      internalID: 394874692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_127
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 132
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70e5b430accd646499f4c18c3246a204
+      internalID: 2101686487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_128
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 133
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c686f862e77d899459eeb8789a2311b2
+      internalID: -1569112982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_129
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 84
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddac3b13f903d264aab2f46c4856c4ad
+      internalID: 665902064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_130
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 84
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 262bafd3a35acdb438784c7f1bd9c82b
+      internalID: -2092440490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_131
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 84
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cabdcaf529060f4c8b8fbfd6157b396
+      internalID: 823757038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_132
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 84
+        width: 90
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2b16342573d8b547bd34985225210bc
+      internalID: 575731549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_133
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 84
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e6efe692aaecb54e9081f939bfd7baf
+      internalID: -1108377432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_134
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 84
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af6bee7d04f42c344914ae7025cdeef3
+      internalID: -1797552108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cyasinsengul-buttons-644039_1280_135
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 35
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae32c517383835438c4c9bc6be87111
+      internalID: 2072119516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 04bfcbefe4b1aba4aa1e94cd1a976712
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      UI_Button_Yellow_Wide: 1192882403
+      cyasinsengul-buttons-644039_1280_0: -705749386
+      cyasinsengul-buttons-644039_1280_1: -1178616498
+      cyasinsengul-buttons-644039_1280_10: -732931012
+      cyasinsengul-buttons-644039_1280_100: 697824421
+      cyasinsengul-buttons-644039_1280_101: -856064127
+      cyasinsengul-buttons-644039_1280_102: 1657970198
+      cyasinsengul-buttons-644039_1280_103: 19391669
+      cyasinsengul-buttons-644039_1280_104: 572046925
+      cyasinsengul-buttons-644039_1280_105: 441870083
+      cyasinsengul-buttons-644039_1280_106: 1934773351
+      cyasinsengul-buttons-644039_1280_107: 1255185072
+      cyasinsengul-buttons-644039_1280_108: 1899804974
+      cyasinsengul-buttons-644039_1280_109: 811583169
+      cyasinsengul-buttons-644039_1280_11: -110569194
+      cyasinsengul-buttons-644039_1280_110: -744766940
+      cyasinsengul-buttons-644039_1280_111: 202005613
+      cyasinsengul-buttons-644039_1280_112: -35901102
+      cyasinsengul-buttons-644039_1280_113: 1176521148
+      cyasinsengul-buttons-644039_1280_114: -1107661079
+      cyasinsengul-buttons-644039_1280_115: -1176411466
+      cyasinsengul-buttons-644039_1280_116: 2103747181
+      cyasinsengul-buttons-644039_1280_117: 862855355
+      cyasinsengul-buttons-644039_1280_118: 1469165777
+      cyasinsengul-buttons-644039_1280_119: -253895835
+      cyasinsengul-buttons-644039_1280_12: 602723487
+      cyasinsengul-buttons-644039_1280_120: -39729256
+      cyasinsengul-buttons-644039_1280_121: 384413129
+      cyasinsengul-buttons-644039_1280_122: 457343594
+      cyasinsengul-buttons-644039_1280_123: -1874507926
+      cyasinsengul-buttons-644039_1280_124: 741059275
+      cyasinsengul-buttons-644039_1280_125: 456529607
+      cyasinsengul-buttons-644039_1280_126: 394874692
+      cyasinsengul-buttons-644039_1280_127: 2101686487
+      cyasinsengul-buttons-644039_1280_128: -1569112982
+      cyasinsengul-buttons-644039_1280_129: 665902064
+      cyasinsengul-buttons-644039_1280_13: -2095099994
+      cyasinsengul-buttons-644039_1280_130: -2092440490
+      cyasinsengul-buttons-644039_1280_131: 823757038
+      cyasinsengul-buttons-644039_1280_132: 575731549
+      cyasinsengul-buttons-644039_1280_133: -1108377432
+      cyasinsengul-buttons-644039_1280_134: -1797552108
+      cyasinsengul-buttons-644039_1280_135: 2072119516
+      cyasinsengul-buttons-644039_1280_14: 1385832207
+      cyasinsengul-buttons-644039_1280_15: 376312036
+      cyasinsengul-buttons-644039_1280_16: 1161347928
+      cyasinsengul-buttons-644039_1280_17: 763442002
+      cyasinsengul-buttons-644039_1280_18: 1321542579
+      cyasinsengul-buttons-644039_1280_19: 1657566093
+      cyasinsengul-buttons-644039_1280_2: -833886313
+      cyasinsengul-buttons-644039_1280_20: -1368932442
+      cyasinsengul-buttons-644039_1280_21: 1677693456
+      cyasinsengul-buttons-644039_1280_22: -2110927335
+      cyasinsengul-buttons-644039_1280_23: 407525972
+      cyasinsengul-buttons-644039_1280_24: -1892829996
+      cyasinsengul-buttons-644039_1280_25: -1667022600
+      cyasinsengul-buttons-644039_1280_26: 2090118958
+      cyasinsengul-buttons-644039_1280_27: 178914729
+      cyasinsengul-buttons-644039_1280_28: -1831509695
+      cyasinsengul-buttons-644039_1280_29: 776537731
+      cyasinsengul-buttons-644039_1280_3: -1087736030
+      cyasinsengul-buttons-644039_1280_30: -1721146901
+      cyasinsengul-buttons-644039_1280_31: 284266197
+      cyasinsengul-buttons-644039_1280_32: 475338046
+      cyasinsengul-buttons-644039_1280_33: 224237933
+      cyasinsengul-buttons-644039_1280_34: -573523911
+      cyasinsengul-buttons-644039_1280_35: 1130036886
+      cyasinsengul-buttons-644039_1280_36: 1713911730
+      cyasinsengul-buttons-644039_1280_37: -2009071611
+      cyasinsengul-buttons-644039_1280_38: -1280802248
+      cyasinsengul-buttons-644039_1280_39: 1363791638
+      cyasinsengul-buttons-644039_1280_40: 2057735023
+      cyasinsengul-buttons-644039_1280_41: -1953662835
+      cyasinsengul-buttons-644039_1280_42: 1580108612
+      cyasinsengul-buttons-644039_1280_43: -2020470794
+      cyasinsengul-buttons-644039_1280_44: -1792141498
+      cyasinsengul-buttons-644039_1280_45: -270174512
+      cyasinsengul-buttons-644039_1280_46: -202795597
+      cyasinsengul-buttons-644039_1280_47: -819086980
+      cyasinsengul-buttons-644039_1280_48: 1375153064
+      cyasinsengul-buttons-644039_1280_49: 1794539320
+      cyasinsengul-buttons-644039_1280_5: -879074084
+      cyasinsengul-buttons-644039_1280_50: -1649132934
+      cyasinsengul-buttons-644039_1280_51: -244240123
+      cyasinsengul-buttons-644039_1280_52: 909358497
+      cyasinsengul-buttons-644039_1280_53: -1269715709
+      cyasinsengul-buttons-644039_1280_54: -1116059163
+      cyasinsengul-buttons-644039_1280_55: -375134158
+      cyasinsengul-buttons-644039_1280_56: -289937566
+      cyasinsengul-buttons-644039_1280_57: -1966129773
+      cyasinsengul-buttons-644039_1280_58: -576509916
+      cyasinsengul-buttons-644039_1280_59: -940805081
+      cyasinsengul-buttons-644039_1280_6: 1025147935
+      cyasinsengul-buttons-644039_1280_60: -534523558
+      cyasinsengul-buttons-644039_1280_61: 1134878623
+      cyasinsengul-buttons-644039_1280_62: -961615563
+      cyasinsengul-buttons-644039_1280_63: 331957611
+      cyasinsengul-buttons-644039_1280_64: 1974898847
+      cyasinsengul-buttons-644039_1280_65: 764062343
+      cyasinsengul-buttons-644039_1280_66: 308631895
+      cyasinsengul-buttons-644039_1280_67: -471223702
+      cyasinsengul-buttons-644039_1280_68: 16317609
+      cyasinsengul-buttons-644039_1280_69: -198792940
+      cyasinsengul-buttons-644039_1280_7: -823172226
+      cyasinsengul-buttons-644039_1280_70: -1768109347
+      cyasinsengul-buttons-644039_1280_71: 1991177408
+      cyasinsengul-buttons-644039_1280_72: 1261964587
+      cyasinsengul-buttons-644039_1280_73: 658969315
+      cyasinsengul-buttons-644039_1280_74: -1398430137
+      cyasinsengul-buttons-644039_1280_75: 576923922
+      cyasinsengul-buttons-644039_1280_76: 689196955
+      cyasinsengul-buttons-644039_1280_77: 1179583900
+      cyasinsengul-buttons-644039_1280_78: -2017528100
+      cyasinsengul-buttons-644039_1280_79: -428480306
+      cyasinsengul-buttons-644039_1280_8: -908423170
+      cyasinsengul-buttons-644039_1280_80: 1611278792
+      cyasinsengul-buttons-644039_1280_81: -75478067
+      cyasinsengul-buttons-644039_1280_82: 1649065100
+      cyasinsengul-buttons-644039_1280_83: -625183263
+      cyasinsengul-buttons-644039_1280_84: -1200986405
+      cyasinsengul-buttons-644039_1280_85: 151081806
+      cyasinsengul-buttons-644039_1280_86: 2014447162
+      cyasinsengul-buttons-644039_1280_87: 90549686
+      cyasinsengul-buttons-644039_1280_88: -1807724072
+      cyasinsengul-buttons-644039_1280_89: 1014078152
+      cyasinsengul-buttons-644039_1280_9: 1768825424
+      cyasinsengul-buttons-644039_1280_90: -1149023070
+      cyasinsengul-buttons-644039_1280_91: -820639797
+      cyasinsengul-buttons-644039_1280_92: -1122102330
+      cyasinsengul-buttons-644039_1280_93: -1725892132
+      cyasinsengul-buttons-644039_1280_94: 690412801
+      cyasinsengul-buttons-644039_1280_95: 277503929
+      cyasinsengul-buttons-644039_1280_96: 1062127075
+      cyasinsengul-buttons-644039_1280_97: 638828421
+      cyasinsengul-buttons-644039_1280_98: 2138549605
+      cyasinsengul-buttons-644039_1280_99: 1724206245
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
