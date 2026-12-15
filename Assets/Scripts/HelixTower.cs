@@ -21,7 +21,8 @@ public class HelixTower : MonoBehaviour
     [SerializeField] private float segmentThickness = 0.3f;
 
     [Header("Colors (her level sıradaki tema)")]
-    [SerializeField] private LevelTheme[] themes =
+    [SerializeField]
+    private LevelTheme[] themes =
     {
         //            ad        arka plan   kule       güvenli    tehlike    hedef
         new LevelTheme("Coral",  "#FDE7DC", "#B9412D", "#F26A4B", "#2A2340", "#FFD23F"),
@@ -105,7 +106,8 @@ public class HelixTower : MonoBehaviour
 
         if (!GameManager.Instance.IsPlaying) return;
 
-        float delta = GetDragDeltaX() * dragSensitivity + GetKeyboardAxis() * keyboardSpeed * Time.deltaTime;
+        // A = sola, D = sağa (klavye yönü ters olmasın diye eksi)
+        float delta = GetDragDeltaX() * dragSensitivity - GetKeyboardAxis() * keyboardSpeed * Time.deltaTime;
         if (delta != 0f) transform.Rotate(0f, -delta, 0f);
     }
 
