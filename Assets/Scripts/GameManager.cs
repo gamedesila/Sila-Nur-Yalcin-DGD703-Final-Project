@@ -1,6 +1,7 @@
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
@@ -27,6 +28,16 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text timeText;
     [SerializeField] private TMP_Text livesText;
     [SerializeField] private TMP_Text levelText;        // opsiyonel: "LEVEL 3"
+    [SerializeField] private bool scoreAsNumberOnly = true; // true: "12", false: "SCORE: 12"
+
+    [Header("HUD - Level ilerleme çubuğu (opsiyonel)")]
+    [SerializeField] private HelixTower tower;
+    [SerializeField] private Image progressFill;          // Image Type = Filled, Horizontal
+    [SerializeField] private TMP_Text currentLevelText;   // soldaki yuvarlak: "1"
+    [SerializeField] private TMP_Text nextLevelText;      // sağdaki yuvarlak: "2"
+
+    [Header("HUD - Kalpler (opsiyonel, livesText yerine)")]
+    [SerializeField] private RectTransform[] hearts;      // 3 kalp Image'ı
     [SerializeField] private Color warningColor = new Color(1f, 0.35f, 0.35f);
 
     [Header("Panels")]
@@ -62,9 +73,13 @@ public class GameManager : MonoBehaviour
     {
         lives = startLives;
         timeLeft = gameDuration;
-        scoreText.text = "SCORE: 0";
-        if (levelText != null) levelText.text = "LEVEL " + LevelProgress.Current;
-        livesText.text = "LIVES: " + lives;
+        int level = LevelProgress.Current;
+        SetScoreText();
+        if (levelText != null) levelText.text = "LEVEL " + level;
+        if (currentLevelText != null) currentLevelText.text = level.ToString();
+        if (nextLevelText != null) nextLevelText.text = (level + 1).ToString();
+        if (progressFill != null) progressFill.fillAmount = 0f;
+        if (livesText != null) livesText.text = "LIVES: " + lives;
         UpdateTimeText();
     }
 
@@ -90,25 +105,65 @@ public class GameManager : MonoBehaviour
     {
         if (!IsPlaying) return;
         score += amount;
-        scoreText.text = "SCORE: " + score;
+        SetScoreText();
 
         // JUICE: puan değişince yazı zıplar
-        scoreText.transform.DOKill(true);
-        scoreText.transform.DOPunchScale(Vector3.one * 0.25f, 0.25f, 6, 0.8f);
+        if (scoreText != null)
+        {
+            scoreText.transform.DOKill(true);
+            scoreText.transform.DOPunchScale(Vector3.one * 0.25f, 0.25f, 6, 0.8f);
+        }
+
+        // JUICE: ilerleme çubuğu yumuşakça dolar
+        if (progressFill != null && tower != null && tower.RingCount > 0)
+        {
+            progressFill.DOKill();
+            progressFill.DOFillAmount(Mathf.Clamp01((float)score / tower.RingCount), 0.3f).SetEase(Ease.OutCubic);
+        }
+    }
+
+    private void SetScoreText()
+    {
+        if (scoreText == null) return;
+        scoreText.text = scoreAsNumberOnly ? score.ToString() : "SCORE: " + score;
     }
 
     public void LoseLife()
     {
         if (!IsPlaying) return;
         lives--;
-        livesText.text = "LIVES: " + Mathf.Max(lives, 0);
 
-        // JUICE: can gidince yazı titrer ve kızarır
-        livesText.rectTransform.DOKill(true);
-        livesText.DOKill(true);
-        livesText.rectTransform.DOShakeAnchorPos(0.35f, 15f, 20);
-        livesText.color = warningColor;
-        livesText.DOColor(Color.white, 0.5f);
+        // JUICE: giden kalp önce sallanır, sonra dönerek aşağı düşer ve kaybolur
+        if (hearts != null && lives >= 0 && lives < hearts.Length && hearts[lives] != null)
+        {
+            RectTransform heart = hearts[lives];
+            Image heartImage = heart.GetComponent<Image>();
+            heart.DOKill(true);
+
+            // Layout Group kalbi yerinde tutmasın, serbestçe düşebilsin
+            LayoutElement layout = heart.GetComponent<LayoutElement>();
+            if (layout == null) layout = heart.gameObject.AddComponent<LayoutElement>();
+            layout.ignoreLayout = true;
+
+            Sequence fall = DOTween.Sequence();
+            fall.Append(heart.DOShakeAnchorPos(0.25f, 10f, 20));
+            fall.Append(heart.DOAnchorPosY(heart.anchoredPosition.y - 250f, 0.6f).SetEase(Ease.InQuad));
+            fall.Join(heart.DORotate(new Vector3(0f, 0f, Random.Range(-200f, 200f)), 0.6f, RotateMode.FastBeyond360));
+            if (heartImage != null) fall.Join(heartImage.DOFade(0f, 0.6f).SetEase(Ease.InQuad));
+            fall.SetUpdate(true); // son can gidince oyun dursa da animasyon bitsin
+            fall.OnComplete(() => heart.gameObject.SetActive(false));
+        }
+
+        // JUICE: can yazısı titrer ve kızarır
+        if (livesText != null)
+        {
+            livesText.text = "LIVES: " + Mathf.Max(lives, 0);
+            livesText.rectTransform.DOKill(true);
+            livesText.DOKill(true);
+            livesText.rectTransform.DOShakeAnchorPos(0.35f, 15f, 20);
+            livesText.color = warningColor;
+            livesText.DOColor(Color.white, 0.5f);
+        }
 
         if (lives <= 0) EndGame(false, "GAME OVER");
     }
@@ -223,3 +278,4 @@ public class GameManager : MonoBehaviour
 #endif
     }
 }
+
