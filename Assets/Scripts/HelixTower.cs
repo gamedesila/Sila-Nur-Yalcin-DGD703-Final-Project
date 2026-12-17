@@ -201,7 +201,10 @@ public class HelixTower : MonoBehaviour
         seg.transform.SetParent(ring, false);
         seg.transform.localPosition = dir * midRadius;
         seg.transform.localRotation = Quaternion.LookRotation(dir);
-        seg.transform.localScale = new Vector3(width, segmentThickness, outerRadius - innerRadius);
+        // Titreme (z-fighting) olmasın: üst üste binen komşu parçalar aynı yükseklikte olmasın.
+        // Tehlikeli parçalar biraz daha kalın -> hem titremez hem daha belirgin görünür.
+        float thickness = segmentThickness + (danger ? 0.06f : (index % 2) * 0.012f);
+        seg.transform.localScale = new Vector3(width, thickness, outerRadius - innerRadius);
         SetColor(seg, color);
 
         HelixSegment helix = seg.AddComponent<HelixSegment>();

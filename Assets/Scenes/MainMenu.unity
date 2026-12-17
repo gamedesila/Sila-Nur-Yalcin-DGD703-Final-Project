@@ -1000,7 +1000,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Play
+  m_text: 'PLAY
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1460,8 +1462,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7f4fc4a7c13f3642990bb185bdb33f4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
-  punchAmount: 0.15
-  duration: 0.25
 --- !u!114 &638738142
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1511,8 +1511,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 3.6541, y: 1.9676}
+  m_SizeDelta: {x: 234.771, y: 59.7961}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &710566318
 MonoBehaviour:
@@ -1581,8 +1581,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 29
-  m_fontSizeBase: 29
+  m_fontSize: 36
+  m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1780,8 +1780,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7f4fc4a7c13f3642990bb185bdb33f4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
-  punchAmount: 0.15
-  duration: 0.25
 --- !u!1 &724913215
 GameObject:
   m_ObjectHideFlags: 0
@@ -2002,7 +2000,7 @@ RectTransform:
   m_Father: {fileID: 520530908}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -2139,7 +2137,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &874899426
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3271,7 +3269,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 1}
   m_SizeDelta: {x: 900, y: 900}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &1276247506
@@ -3837,8 +3835,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7f4fc4a7c13f3642990bb185bdb33f4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
-  punchAmount: 0.15
-  duration: 0.25
 --- !u!114 &1486323960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4237,7 +4233,7 @@ RectTransform:
   m_Father: {fileID: 1038094330}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -4700,8 +4696,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7f4fc4a7c13f3642990bb185bdb33f4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonPunch
-  punchAmount: 0.15
-  duration: 0.25
 --- !u!114 &1870993433
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4835,9 +4829,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 465d698cd8b06b446af40044eb0361b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
-  settingsPanel: {fileID: 0}
-  bestScoreText: {fileID: 0}
-  gameSceneName: Game
 --- !u!114 &1893558551
 MonoBehaviour:
   m_ObjectHideFlags: 0

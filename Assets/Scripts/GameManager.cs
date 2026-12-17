@@ -60,6 +60,7 @@ public class GameManager : MonoBehaviour
     private int lastShownSecond = -1;
     private bool isPaused;
     private bool isGameOver;
+    private int wonLevel; // kazanılan level (Restart'ta aynı leveli tekrar oynamak için)
 
     public bool IsPlaying => !isPaused && !isGameOver;
 
@@ -223,7 +224,9 @@ public class GameManager : MonoBehaviour
     // Ball, yeşil zemine inince çağırır
     public void WinGame()
     {
+        if (isGameOver) return;
         int finished = LevelProgress.Current;
+        wonLevel = finished;
         LevelProgress.Advance(); // sonraki oyunda bir üst level açılır
         EndGame(true, "LEVEL " + finished + " COMPLETE!");
     }
@@ -261,6 +264,8 @@ public class GameManager : MonoBehaviour
 
     public void RestartGame()
     {
+        // Win ekranından Restart: aynı leveli tekrar oyna (ilerleme geri alınır, Next ile tekrar açılır)
+        if (wonLevel > 0) LevelProgress.Current = wonLevel;
         SceneLoader.Load(SceneManager.GetActiveScene().name);
     }
 
@@ -278,4 +283,3 @@ public class GameManager : MonoBehaviour
 #endif
     }
 }
-
