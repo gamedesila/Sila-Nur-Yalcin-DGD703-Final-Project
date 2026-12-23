@@ -5,7 +5,7 @@ GitHub: gamedesila
 Unity version: 6000.3.10f1 (Unity 6.3 LTS)
 Platform: PC (Windows) – mobile-style hyper-casual game
 Figma board: https://www.figma.com/design/snguKQnTw9LhzmpbhmVlTa/Spiral-Drop-UI-Board?node-id=0-1&p=f&t=Cqb5bOgWOmQT5Gbf-0
-Gameplay video: Sila-Nur-Yalcin-Gameplay.mp4
+Gameplay video: Sila-Nur-Yalcin-Gameplay.mp4 and gameplay ekrandeğişimideneme 
 
 1. Concept
 Spiral Drop is a short arcade game inspired by helix tower games. A ball keeps bouncing on the rings of a tall tower. The player rotates the tower so the ball falls through the gaps, ring by ring. The goal is to reach the green floor at the bottom before time runs out, without touching the red parts too often.
